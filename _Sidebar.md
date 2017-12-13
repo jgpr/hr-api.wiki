@@ -1,0 +1,2 @@
+- [Index](https://github.com/jgpr/hr-api/wiki/home)
+	- [Contrast](https://github.com/jgpr/hr-api/wiki/contrast)
